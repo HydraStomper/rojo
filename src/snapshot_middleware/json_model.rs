@@ -130,6 +130,10 @@ fn json_model_from_pair<'sync>(
         }
     }
 
+    // Instance properties are stored in a hash map whose order changes from one run to the
+    // next, so they're sorted to keep the written file the same each time.
+    properties.sort_keys();
+
     let mut children = Vec::with_capacity(new_inst.children().len());
 
     for new_child_ref in new_inst.children() {

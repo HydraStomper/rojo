@@ -49,6 +49,8 @@ syncback_tests! {
     ignore_trees_removing => [],
     // Ensures that all of the JSON middlewares are handled as expected
     json_middlewares => ["src/dir_with_meta/init.meta.json", "src/model_json.model.json", "src/project_json.project.json"],
+    // Ensures that properties in JSON files are written in the same order on every run
+    json_property_order => ["src/tool/init.meta.json", "src/part.model.json"],
     // Ensures projects that refer to other projects work as expected
     nested_projects => ["nested.project.json", "string_value.txt"],
     // Ensures files that are ignored by nested projects are picked up if

@@ -1,0 +1,16 @@
+---
+source: tests/tests/syncback.rs
+expression: src/part.model.json
+---
+{
+  "className": "Part",
+  "properties": {
+    "Anchored": true,
+    "CanCollide": false,
+    "CastShadow": false,
+    "Locked": true,
+    "Massless": true,
+    "Reflectance": 0.25,
+    "Transparency": 0.5
+  }
+}

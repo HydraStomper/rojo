@@ -144,6 +144,10 @@ impl AdjacentMetadata {
             }
         }
 
+        // Instance properties are stored in a hash map whose order changes from one run to the
+        // next, so they're sorted to keep the written file the same each time.
+        properties.sort_keys();
+
         Ok(Some(Self {
             ignore_unknown_instances: if ignore_unknown_instances {
                 Some(true)
@@ -371,6 +375,10 @@ impl DirectoryMetadata {
                 }
             }
         }
+
+        // Instance properties are stored in a hash map whose order changes from one run to the
+        // next, so they're sorted to keep the written file the same each time.
+        properties.sort_keys();
 
         Ok(Some(Self {
             ignore_unknown_instances: if ignore_unknown_instances {

@@ -1,0 +1,17 @@
+---
+source: tests/tests/syncback.rs
+expression: src/tool/init.meta.json
+---
+{
+  "properties": {
+    "CanBeDropped": false,
+    "Enabled": false,
+    "ManualActivationOnly": true,
+    "RequiresHandle": false,
+    "Tags": [
+      "LoadoutTool"
+    ],
+    "ToolTip": "A tool"
+  },
+  "className": "Tool"
+}
